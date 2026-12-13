@@ -3,8 +3,10 @@
 **Author:** Gautam Sinha
 **Date:** 13 December 2026
 
-> Copy this content into a Google Doc or Microsoft Word document, then insert the
-> screenshots at the marked **[SCREENSHOT]** points before exporting/uploading.
+> Copy this content into a Google Doc or Microsoft Word document. Screenshots below are
+> already embedded from `screenshots/` (captured via an automated browser run against
+> the live app and MongoDB Atlas). The 3 items marked **[TODO: your screenshot]** need
+> to be added by you from your own Atlas web login, since that requires your credentials.
 
 ## 1. Objective
 
@@ -72,11 +74,11 @@ Flask_and_MongoDB_GautamSinha/
 5. Copied `.env.example` to `.env` and filled in the real Atlas connection string
    (this file is listed in `.gitignore` and is **not** committed to GitHub).
 
-**[SCREENSHOT 1]** — MongoDB Atlas dashboard showing the cluster (Database → your cluster).
+**[TODO: your screenshot]** — MongoDB Atlas dashboard showing the cluster (Database → your cluster).
 
-**[SCREENSHOT 2]** — Atlas "Database Access" page showing the database user created.
+**[TODO: your screenshot]** — Atlas "Database Access" page showing the database user created.
 
-**[SCREENSHOT 3]** — Atlas "Network Access" page showing the allow-listed IP.
+**[TODO: your screenshot]** — Atlas "Network Access" page showing the allow-listed IP.
 
 ## 6. Running the Application
 
@@ -93,7 +95,7 @@ Expected terminal output:
  * Running on http://127.0.0.1:5000
 ```
 
-**[SCREENSHOT 4]** — Terminal showing the Flask app running.
+**[TODO: your screenshot]** — Terminal showing `python app.py` running on your machine.
 
 ## 7. Testing the API with curl
 
@@ -178,7 +180,7 @@ curl -s http://127.0.0.1:5000/api/entries
 }
 ```
 
-**[SCREENSHOT 5]** — Terminal showing the curl commands above and their JSON responses.
+![curl commands and JSON responses](screenshots/5_curl_commands_output.png)
 
 ## 8. Testing the Frontend Form in the Browser
 
@@ -190,13 +192,13 @@ curl -s http://127.0.0.1:5000/api/entries
    block it); to see the backend error path instead, resubmit a request with curl
    missing a field (shown in §7.3), or temporarily remove the `required` attribute.
 
-**[SCREENSHOT 6]** — Browser showing the empty form at `http://127.0.0.1:5000/`.
+![Empty form](screenshots/1_empty_form.png)
 
-**[SCREENSHOT 7]** — Browser showing the filled-in form before submission.
+![Filled form before submission](screenshots/2_filled_form.png)
 
-**[SCREENSHOT 8]** — Browser showing the green success message and updated "Recent Submissions" list after submission.
+![Success message and updated Recent Submissions list](screenshots/3_success_result.png)
 
-**[SCREENSHOT 9]** — Browser or Postman/curl showing an error response (e.g., §7.3 or §7.4).
+![Error message shown in the browser](screenshots/4_error_result.png)
 
 ## 9. Verifying Data in MongoDB Atlas
 
@@ -205,7 +207,7 @@ curl -s http://127.0.0.1:5000/api/entries
 3. Confirm the documents inserted via the form/curl are present, each with `name`,
    `email`, `message`, and `created_at` fields.
 
-**[SCREENSHOT 10]** — Atlas "Browse Collections" view showing the `submissions` collection with the inserted documents.
+**[TODO: your screenshot]** — Atlas "Browse Collections" view showing the `submissions` collection with the inserted documents (you should see entries from "Gautam Sinha" / "Incomplete Entry" matching the browser screenshots above).
 
 ## 10. Conclusion
 
